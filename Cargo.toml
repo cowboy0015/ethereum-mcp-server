@@ -4,5 +4,22 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+alloy = "1.0.42"
 anyhow = "1.0.100"
+async-trait = "0.1.89"
+dotenv = "0.15.0"
+hex = "0.4.3"
+keccak = "0.1.5"
+reqwest = "0.12.24"
+rmcp = { version = "0.10.0", features = ["server"] }
+rust_decimal = "1.39.0"
+serde = "1.0.228"
+serde_json = "1.0.145"
+thiserror = "2.0.17"
 tokio = { version = "1", features = ["full"] }
+tracing = "0.1.43"
+tracing-appender = "0.2.4"
+tracing-subscriber = "0.3.22"
+
+[dev-dependencies]
+rstest = "0.26.1"
